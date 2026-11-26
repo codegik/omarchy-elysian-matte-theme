@@ -37,9 +37,9 @@ return {
         cursor               = "#fdfffd",
         foreground           = "#fdfffd",
         background           = "#010401",
-        selection            = "#071c07",
+        selection            = "#3a3a3a",
         selection_foreground = "#fdfffd",
-        selection_background = "#071c07",
+        selection_background = "#3a3a3a",
       },
     },
     -- set up hot reload
